@@ -30,7 +30,7 @@ const projects = [
   {
     name: "HerbalVision AI",
     desc: "An AI-powered project for exploring herbal concepts and identifying insights. I used ChatGPT and Google AI Studio to research, organise and refine the ideas behind it.",
-    role: "Your role here",
+    role: "Built it myself",
     tools: ["ChatGPT", "Google AI Studio"],
   },
   {
