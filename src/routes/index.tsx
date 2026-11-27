@@ -36,7 +36,7 @@ const projects = [
   {
     name: "Personal Portfolio Website",
     desc: "A personal portfolio website built with Lovable to bring my profile, interests and work together in one place — introduction, skills, projects, education and contact.",
-    role: "Your role here",
+    role: "Built it myself",
     tools: ["Lovable"],
   },
 ];
