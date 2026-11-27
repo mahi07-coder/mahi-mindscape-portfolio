@@ -15,8 +15,8 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-// Placeholders — swap in the real profile URLs as soon as they are known.
-const linkedinUrl = "https://www.linkedin.com/in/your-linkedin";
+// LinkedIn supplied by Mahi; GitHub still a placeholder until the real link arrives.
+const linkedinUrl = "https://www.linkedin.com/in/mahi-naruka-381144402";
 const githubUrl = "https://github.com/your-github-username";
 
 const interests = ["Biotechnology", "Graphic Designing", "Media Managing", "Writing"];
