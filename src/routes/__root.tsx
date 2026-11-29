@@ -111,6 +111,14 @@ function RootShell({ children }: { children: ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
+        {/*
+         * Botpress Webchat — "JECRC Biochemistry Assistant".
+         * Plain tags in the shell's <head> so they ship once in the served HTML and are never
+         * unmounted by the router: inject.js carries the webchat runtime, the deferred config
+         * script boots it against your bot. Keep this order.
+         */}
+        <script src="https://cdn.botpress.cloud/webchat/v3.7/inject.js" />
+        <script src="https://files.bpcontent.cloud/2026/11/29/11/20261129111054-ZP5QGTJ6.js" defer />
       </head>
       <body>
         {children}
